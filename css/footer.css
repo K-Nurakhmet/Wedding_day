@@ -1,0 +1,67 @@
+.footer {
+	display: flex;
+	height: 500px;
+	margin-bottom: 0px;
+	padding: 60px 0 50px;
+	background-image: url('../img/Background-dark-1.png');
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+.footer__container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 30px;
+	text-align: center;
+}
+
+.footer__title {
+	font-family: "Atziluth", serif;
+	font-size: clamp(42px, 10vw, 70px);
+	background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold2));
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	line-height: 1.2;
+}
+
+.footer__heart {
+	font-size: 40px;
+	animation: heartbeat 1.5s ease-in-out infinite;
+	display: block;
+	margin: 0 auto;
+}
+
+.footer__text {
+	padding-top: 10px;
+	font-family: "Montserrat", serif;
+	font-size: 18px;
+	letter-spacing: 4px;
+	color: var(--gold);
+	text-transform: uppercase;
+}
+
+@keyframes heartbeat {
+
+	0%,
+	100% {
+		transform: scale(1);
+	}
+
+	14% {
+		transform: scale(1.15);
+	}
+
+	28% {
+		transform: scale(1);
+	}
+
+	42% {
+		transform: scale(1.1);
+	}
+
+	70% {
+		transform: scale(1);
+	}
+}

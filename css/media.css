@@ -1,0 +1,72 @@
+/* Планшеты */
+@media (min-width: 481px) {
+	body {
+		font-size: 22px;
+	}
+
+	.container {
+		max-width: 768px;
+	}
+
+	.title {
+		font-size: clamp(38px, 8vw, 65px);
+	}
+
+	.header {
+		height: 900px;
+		background-position: center top;
+	}
+
+	.guests__bg {
+		top: -130px;
+	}
+
+	.guests__art {
+		max-height: 205px;
+	}
+
+	.photo__item-img {
+		object-position: 50% 15%;
+	}
+
+	.galery-2 .photo__item-img {
+		object-position: 50% 40%;
+	}
+
+	.galery-3 .photo__item-img {
+		object-position: 50% 40%;
+	}
+
+	.calendar__container {
+		padding: 60px 20px 0;
+	}
+
+	.geolacation__hand {
+		top: -90px;
+	}
+
+	.geolocation__link {
+		width: 180px;
+		font-size: 20px;
+	}
+
+	.invitation__container {
+		align-items: center;
+	}
+
+	.invitation-form {
+		width: 100%;
+		max-width: 500px;
+		font-size: 22px;
+	}
+
+	.reveal.show {
+		line-height: 1;
+	}
+
+	.footer__text {
+		max-width: 400px;
+	}
+}
+
+/* Ноутбуки */

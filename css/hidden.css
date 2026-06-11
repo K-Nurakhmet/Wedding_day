@@ -1,0 +1,155 @@
+/* FLOATING */
+
+.events__item-img,
+.guests__img {
+	animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+	0% {
+		transform: translateY(0px);
+	}
+
+	50% {
+		transform: translateY(-10px);
+	}
+
+	100% {
+		transform: translateY(0px);
+	}
+}
+
+/* PHOTO HOVER */
+
+.photo__item {
+	overflow: hidden;
+}
+
+.photo__item-img {
+	transition: transform 1.2s ease;
+}
+
+.photo__item:hover .photo__item-img {
+	transform: scale(1.08);
+}
+
+/* GOLD SHINE BUTTON */
+
+.geolocation__link,
+.invitation-form__btn {
+	position: relative;
+	overflow: hidden;
+}
+
+.geolocation__link::before,
+.invitation-form__btn::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: -100%;
+	width: 60%;
+	height: 100%;
+	background: linear-gradient(120deg,
+			transparent,
+			rgba(255, 255, 255, 0.7),
+			transparent);
+	transform: skewX(-20deg);
+	animation: shine 4s infinite;
+}
+
+@keyframes shine {
+	100% {
+		left: 200%;
+	}
+}
+
+/*! ===== SCROLL ANIMATIONS ===== */
+.reveal {
+	opacity: 0;
+	filter: blur(12px);
+	will-change: transform, opacity;
+	transition:
+		transform 1.8s cubic-bezier(.22, 1, .36, 1),
+		opacity 1.8s ease,
+		filter 1.8s ease;
+}
+
+.reveal-left {
+	transform: translateX(-100px);
+}
+
+.reveal-right {
+	transform: translateX(100px);
+}
+
+.reveal-up {
+	transform: translateY(100px);
+}
+
+.reveal-scale {
+	transform: scale(.8);
+}
+
+/* Карта крутится при появлении */
+.reveal-rotate {
+	transform: perspective(1000px) rotateY(90deg) scale(.8);
+}
+
+.reveal.show {
+	opacity: 1;
+	filter: blur(0);
+	transform: translateX(0) translateY(0) scale(1);
+}
+
+.reveal-rotate.show {
+	opacity: 1;
+	filter: blur(0);
+	transform: perspective(1000px) rotateY(0deg) scale(1);
+}
+
+/* Галерея появляется по очереди */
+
+.photo__item {
+	transition-duration: 2s !important;
+}
+
+.photo__item:nth-child(1) {
+	transition-delay: .1s;
+}
+
+.photo__item:nth-child(2) {
+	transition-delay: .4s;
+}
+
+.photo__item:nth-child(3) {
+	transition-delay: .7s;
+}
+
+.photo__item:nth-child(4) {
+	transition-delay: 1s;
+}
+
+.photo__item:nth-child(5) {
+	transition-delay: 1.3s;
+}
+
+.geolocation__img {
+	opacity: 0;
+	filter: blur(15px);
+
+	transform:
+		perspective(1200px) rotateY(270deg) scale(0.5);
+
+	transition:
+		transform 3.5s cubic-bezier(.22, 1, .36, 1),
+		opacity 3s ease,
+		filter 3s ease;
+}
+
+.geolocation__img.show {
+	opacity: 1;
+	filter: blur(0);
+
+	transform:
+		perspective(1200px) rotateY(0deg) scale(1);
+}

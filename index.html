@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="kz">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="preload" href="fonts/Atziluth_Script.ttf" as="font" crossorigin>
+	<link rel="preload" href="fonts/CormorantGaramond-Light.ttf" as="font" crossorigin>
+
+	<link rel="stylesheet" href="css/normalize.css">
+	<link rel="stylesheet" href="css/style.css">
+	<script src="js/script.js" defer></script>
+
+	<link rel="icon" type="image/png" sizes="32x32" href="/img/icon.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/img/icon.png">
+
+	<title>Wending-day</title>
+</head>
+
+<body>
+	<header class="header">
+		<div class="container header__container">
+			<h1 class="header__title title">Нұрлыбек</h1>
+			<p class="header__text">&</p>
+			<h2 class="header__title title">Аймира</h2>
+
+			<div class="header__music" id="musicPlayer">
+				<div class="header__wave"></div>
+
+				<button class="header__music-btn" id="playBtn">
+					<svg class="play-icon" viewBox="0 0 24 24">
+						<path d="M8 5v14l11-7z" fill="white" />
+					</svg>
+
+					<svg class="pause-icon" viewBox="0 0 24 24">
+						<path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="white" />
+					</svg>
+				</button>
+
+				<audio class="header__music-audio" id="audio">
+					<source src="img/Дос-Мұқасан - Той жыры.mp3" type="audio/mpeg">
+				</audio>
+			</div>
+		</div>
+	</header>
+
+	<section class="guests section">
+		<img class="guests__bg" src="img/Background-white-2.png" alt="Photo">
+		<div class="container quests__container">
+			<h2 class="guests__title title">Құрметті қонақтар</h2>
+			<p class="guests__text ">Құрметті ағайын-туыс, құда-жекжат, дос-жарандар! Сіз(дер)ді ұлымыз Нұрлыбек мен
+				келініміз Аймираның шаңырақ көтеру тойына арналған салтанатты ақ дастарханымыздың қадірлі қонағы болуға
+				шақырамыз.</p>
+			<img class="guests__img" src="img/guests-icon.png" alt="Photo">
+
+			<p class="guests__subtitle">Ізгі тілекпен</p>
+			<h3 class="guests__title title">Усен - Гульнар</h3>
+			<img class="guests__art" src="img/guests-art.png" alt="Photo">
+		</div>
+	</section>
+
+	<section class="photo section">
+		<img class="photo__bg" src="img/Background-dark-1.png" alt="Photo">
+		<div class="container photo__container">
+			<h2 class="photo__title title">Фотолар</h2>
+			<p class="photo__icon">✦</p>
+
+			<ul class="photo__list">
+				<li class="photo__item galery-1"><img class="photo__item-img" src="img/gallery-1.jpg" alt="Photo"></li>
+				<li class="photo__item galery-2"><img class="photo__item-img" src="img/gallery-2.jpg" alt="Photo"></li>
+				<li class="photo__item galery-3"><img class="photo__item-img" src="img/gallery-3.jpg" alt="Photo"></li>
+				<li class="photo__item galery-4"><img class="photo__item-img" src="img/gallery-4.jpg" alt="Photo"></li>
+				<li class="photo__item galery-5"><img class="photo__item-img" src="img/gallery-5.jpg" alt="Photo"></li>
+			</ul>
+		</div>
+	</section>
+
+	<section class="calendar section">
+		<div class="calendar__container container">
+			<h2 class="calendar__title title">12 қыркүйек 2026</h2>
+			<p class="calendar__time">17:00</p>
+
+			<ul class="calendar-date__list">
+				<li class="calendar-date__item">дс</li>
+				<li class="calendar-date__item">сс</li>
+				<li class="calendar-date__item">ср</li>
+				<li class="calendar-date__item">бс</li>
+				<li class="calendar-date__item">жм</li>
+				<li class="calendar-date__item">сб</li>
+				<li class="calendar-date__item">жс</li>
+			</ul>
+
+			<ul class="calendar__list">
+				<li class="calendar__item"></li>
+				<li class="calendar__item">1</li>
+				<li class="calendar__item">2</li>
+				<li class="calendar__item">3</li>
+				<li class="calendar__item">4</li>
+				<li class="calendar__item">5</li>
+				<li class="calendar__item">6</li>
+				<li class="calendar__item">7</li>
+				<li class="calendar__item">8</li>
+				<li class="calendar__item">9</li>
+				<li class="calendar__item">10</li>
+				<li class="calendar__item">11</li>
+				<li class="calendar__item calendar__item_heart">
+					<svg class="heart-svg" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+						<path
+							d="M22 34 C22 34 6 24 6 14 C6 9.5 9.5 6 14 6 C17 6 19.5 7.5 22 10 C24.5 7.5 27 6 30 6 C34.5 6 38 9.5 38 14 C38 24 22 34 22 34Z"
+							fill="none" stroke="#ff6b8a" stroke-width="1.8" stroke-linejoin="round"></path>
+					</svg>
+					<span>12</span>
+				</li>
+				<li class="calendar__item">13</li>
+				<li class="calendar__item">14</li>
+				<li class="calendar__item">15</li>
+				<li class="calendar__item">16</li>
+				<li class="calendar__item">17</li>
+				<li class="calendar__item">18</li>
+				<li class="calendar__item">19</li>
+				<li class="calendar__item">20</li>
+				<li class="calendar__item">21</li>
+				<li class="calendar__item">22</li>
+				<li class="calendar__item">23</li>
+				<li class="calendar__item">24</li>
+				<li class="calendar__item">25</li>
+				<li class="calendar__item">26</li>
+				<li class="calendar__item">27</li>
+				<li class="calendar__item">28</li>
+				<li class="calendar__item">29</li>
+				<li class="calendar__item">30</li>
+			</ul>
+		</div>
+	</section>
+
+	<section class=" section dress-code">
+		<div class="container dress-code__container">
+			<img class="dress-code__bg" src="img/Background-dark-1.png" alt="Photo">
+			<h2 class="dress-code__title title">DRESS-CODE</h2>
+			<p class="dress-code__text ">Құрметті қонақтар, тойға әдемі әрі салтанатты киіммен келулеріңізді
+				сұраймыз.
+			</p>
+
+			<img class="dree-code__img" src="img/dress-code.png" alt="Photo">
+
+			<p class="drees-code__text">Тойға дейін:</p>
+			<div class="drees-code__box">
+				<div class="drees-code__box-time">
+					<p class="drees-code__box-time__sec" id="cd-d">00</p>
+					<p class="drees-code__box-time__text">күн</p>
+				</div>
+				<div class="drees-code__box-time">
+					<p class="drees-code__box-time__sec" id="cd-h">00</p>
+					<p class="drees-code__box-time__text">сағат</p>
+				</div>
+				<div class="drees-code__box-time">
+					<p class="drees-code__box-time__sec" id="cd-m">00</p>
+					<p class="drees-code__box-time__text">минут</p>
+				</div>
+				<div class="drees-code__box-time">
+					<p class="drees-code__box-time__sec" id="cd-s">00</p>
+					<p class="drees-code__box-time__text">секунд</p>
+				</div>
+			</div>
+
+
+
+		</div>
+	</section>
+
+	<section class="geolocation section">
+		<div class="geolocation__container container">
+			<img class="geolacation__hand" src="img/hand.png" alt="Photo">
+			<h2 class="geolocation__title title">Өтетін орны</h2>
+			<img class="geolocation__img" src="img/geolacation.png" alt="Geolacation">
+			<p class="geolocation__text">г. Алматы, пр. Аль-Фараби 77/8,</p>
+			<a class="geolocation__link" href="https://2gis.kz/almaty">Картаға өту</a>
+		</div>
+	</section>
+
+	<section class="events section">
+		<div class="events__container container">
+			<h2 class="events__title title">Бағдарлама</h2>
+			<p class="events__subtitle">Той бағдарламасы</p>
+			<p class="events__icon">✦</p>
+
+			<ul class="events__list">
+				<li class="events__item">
+					<img class="events__item-img" src="img/event-1.svg" alt="Photo">
+					<div class="events__item-box">
+						<p class="events__item-time">17:00</p>
+						<p class="events__item-text">Қонақтарды қарсы алу</p>
+					</div>
+				</li>
+
+				<li class="events__item">
+					<img class="events__item-img events__item-img_bottom" src="img/event-2.png" alt="Photo">
+					<div class="events__item-box">
+						<p class="events__item-time">18:00</p>
+						<p class="events__item-text">Беташар рәсімі</p>
+					</div>
+				</li>
+
+				<li class="events__item">
+					<img class="events__item-img" src="img/event-3.png" alt="Photo">
+					<div class="events__item-box">
+						<p class="events__item-time">19:00</p>
+						<p class="events__item-text">Құдаларды қарсы алу</p>
+					</div>
+				</li>
+
+				<li class="events__item">
+					<img class="events__item-img" src="img/event-4.png" alt="Photo">
+					<div class="events__item-box">
+						<p class="events__item-time">20:00</p>
+						<p class="events__item-text">Той салтанаты</p>
+					</div>
+				</li>
+
+				<li class="events__item">
+					<img class="events__item-img" src="img/event-5.png" alt="Photo">
+					<div class="events__item-box">
+						<p class="events__item-time">22:00</p>
+						<p class="events__item-text">Тойдың торты</p>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</section>
+
+	<section class="section invitation">
+		<div class="container invitation__container">
+			<img class="invitation__bg" src="img/Background-white-2.png" alt="Photo">
+			<h2 class="invitation__title title">Құрметті қонақ,
+				тойға келетініңізді растаңыз</h2>
+
+			<form class="invitation-form" name="invitation_form" method="post">
+
+				<input class="invitation-form__input" id="username" type="text" name="firstname"
+					placeholder="Толық аты-жөніңіз" required>
+
+				<fieldset class="invitation-form__fieldset">
+					<input class="invitation-form__fieldset-input" id="come" value="come" type="radio" name="come">
+					<label class="nvitation-form__fieldset-label" for="come">Келемін</label>
+
+					<input class="invitation-form__fieldset-input" id="family" value="family" type="radio" name="come">
+					<label class="nvitation-form__fieldset-label" for="family">Отбасыммен келемін</label>
+
+					<input class="invitation-form__fieldset-input" id="wont-go" value="wont-go" type="radio"
+						name="come">
+					<label class="nvitation-form__fieldset-label" for="wont-go">Өкінішке орай, келе
+						алмаймын</label>
+				</fieldset>
+
+				<button class="invitation-form__btn" type="submit">Жауап беру</button>
+			</form>
+
+
+		</div>
+	</section>
+
+	<footer class="footer">
+		<div class="container footer__container">
+			<h2 class="footer__title title">Біз сіздерді күтеміз!</h2>
+			<p class="footer__heart zoom-hidden">❤️</p>
+			<p class="footer__text hidden">Нұрлыбек & Аймира 12.09.2026</p>
+		</div>
+	</footer>
+
+	<section class="fon"></section>
+
+</body>
+
+</html>

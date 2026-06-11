@@ -1,0 +1,57 @@
+.dress-code {
+	position: relative;
+	font-family: "Cormorant Garamond", serif;
+	color: var(--text);
+}
+
+.dress-code__bg {
+	position: absolute;
+	z-index: -1;
+	height: 100%;
+	width: 100%;
+	top: 0;
+	left: 0;
+	object-fit: cover;
+	object-position: top center;
+	transform: scaleX(-1)
+}
+
+.dress-code__container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 14px;
+	text-align: center;
+}
+
+.dress-code__title {
+	font-size: clamp(38px, 8vw, 56px);
+	font-weight: 300;
+	text-transform: uppercase;
+	color: var(--gold2);
+}
+
+.dree-code__img {
+	width: 258px;
+	height: 118px;
+	object-fit: contain;
+}
+
+.drees-code__text {
+	color: var(--text);
+}
+
+.drees-code__box {
+	display: flex;
+	justify-content: center;
+	gap: 18px;
+}
+
+.drees-code__box-time {
+	color: var(--white);
+}
+
+.drees-code__box-time__text {
+	color: var(--text);
+}
