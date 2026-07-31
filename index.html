@@ -21,9 +21,9 @@
 <body>
 	<header class="header">
 		<div class="container header__container">
-			<h1 class="header__title title">Нұрлыбек</h1>
+			<h1 class="header__title title">Данияр</h1>
 			<p class="header__text">&</p>
-			<h2 class="header__title title">Аймира</h2>
+			<h2 class="header__title title">Диляра</h2>
 
 			<div class="header__music" id="musicPlayer">
 				<div class="header__wave"></div>
@@ -55,7 +55,8 @@
 			<img class="guests__img" src="img/guests-icon.png" alt="Photo">
 
 			<p class="guests__subtitle">Ізгі тілекпен</p>
-			<h3 class="guests__title title">Усен - Гульнар</h3>
+			<h3 class="guests__title title">(Сайлаубай) - Алуаш</h3>
+			<h3 class="guests__title title">(Бегендік) - Алмагүл</h3>
 			<img class="guests__art" src="img/guests-art.png" alt="Photo">
 		</div>
 	</section>
@@ -78,7 +79,7 @@
 
 	<section class="calendar section">
 		<div class="calendar__container container">
-			<h2 class="calendar__title title">12 қыркүйек 2026</h2>
+			<h2 class="calendar__title title">15 тамыз 2026</h2>
 			<p class="calendar__time">17:00</p>
 
 			<ul class="calendar-date__list">
@@ -93,6 +94,10 @@
 
 			<ul class="calendar__list">
 				<li class="calendar__item"></li>
+				<li class="calendar__item"></li>
+				<li class="calendar__item"></li>
+				<li class="calendar__item"></li>
+				<li class="calendar__item"></li>
 				<li class="calendar__item">1</li>
 				<li class="calendar__item">2</li>
 				<li class="calendar__item">3</li>
@@ -104,17 +109,17 @@
 				<li class="calendar__item">9</li>
 				<li class="calendar__item">10</li>
 				<li class="calendar__item">11</li>
+				<li class="calendar__item">12</li>
+				<li class="calendar__item">13</li>
+				<li class="calendar__item">14</li>
 				<li class="calendar__item calendar__item_heart">
 					<svg class="heart-svg" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
 						<path
 							d="M22 34 C22 34 6 24 6 14 C6 9.5 9.5 6 14 6 C17 6 19.5 7.5 22 10 C24.5 7.5 27 6 30 6 C34.5 6 38 9.5 38 14 C38 24 22 34 22 34Z"
 							fill="none" stroke="#ff6b8a" stroke-width="1.8" stroke-linejoin="round"></path>
 					</svg>
-					<span>12</span>
+					<span>15</span>
 				</li>
-				<li class="calendar__item">13</li>
-				<li class="calendar__item">14</li>
-				<li class="calendar__item">15</li>
 				<li class="calendar__item">16</li>
 				<li class="calendar__item">17</li>
 				<li class="calendar__item">18</li>
@@ -130,6 +135,7 @@
 				<li class="calendar__item">28</li>
 				<li class="calendar__item">29</li>
 				<li class="calendar__item">30</li>
+				<li class="calendar__item">31</li>
 			</ul>
 		</div>
 	</section>
@@ -137,33 +143,39 @@
 	<section class=" section dress-code">
 		<div class="container dress-code__container">
 			<img class="dress-code__bg" src="img/Background-dark-1.png" alt="Photo">
-			<h2 class="dress-code__title title">DRESS-CODE</h2>
-			<p class="dress-code__text ">Құрметті қонақтар, тойға әдемі әрі салтанатты киіммен келулеріңізді
-				сұраймыз.
-			</p>
+			<img class="dress-code__hand" src="img/hand.png" alt="Photo">
+			<h2 class="dress-code__title visually-hidden">DRESS-CODE</h2>
+			<div class="countdown-card">
 
-			<img class="dree-code__img" src="img/dress-code.png" alt="Photo">
+				<p class="countdown-title">
+					Тойға дейін
+				</p>
 
-			<p class="drees-code__text">Тойға дейін:</p>
-			<div class="drees-code__box">
-				<div class="drees-code__box-time">
-					<p class="drees-code__box-time__sec" id="cd-d">00</p>
-					<p class="drees-code__box-time__text">күн</p>
+				<div class="drees-code__box">
+
+					<div class="drees-code__box-time">
+						<span id="cd-d">00</span>
+						<small>КҮН</small>
+					</div>
+
+					<div class="drees-code__box-time">
+						<span id="cd-h">00</span>
+						<small>САҒАТ</small>
+					</div>
+
+					<div class="drees-code__box-time">
+						<span id="cd-m">00</span>
+						<small>МИНУТ</small>
+					</div>
+
+					<div class="drees-code__box-time">
+						<span id="cd-s">00</span>
+						<small>СЕКУНД</small>
+					</div>
+
 				</div>
-				<div class="drees-code__box-time">
-					<p class="drees-code__box-time__sec" id="cd-h">00</p>
-					<p class="drees-code__box-time__text">сағат</p>
-				</div>
-				<div class="drees-code__box-time">
-					<p class="drees-code__box-time__sec" id="cd-m">00</p>
-					<p class="drees-code__box-time__text">минут</p>
-				</div>
-				<div class="drees-code__box-time">
-					<p class="drees-code__box-time__sec" id="cd-s">00</p>
-					<p class="drees-code__box-time__text">секунд</p>
-				</div>
+
 			</div>
-
 
 
 		</div>
@@ -171,11 +183,13 @@
 
 	<section class="geolocation section">
 		<div class="geolocation__container container">
-			<img class="geolacation__hand" src="img/hand.png" alt="Photo">
+
 			<h2 class="geolocation__title title">Өтетін орны</h2>
 			<img class="geolocation__img" src="img/geolacation.png" alt="Geolacation">
-			<p class="geolocation__text">г. Алматы, пр. Аль-Фараби 77/8,</p>
-			<a class="geolocation__link" href="https://2gis.kz/almaty">Картаға өту</a>
+			<p class="geolocation__text">"Ажар сарайы"</p>
+			<a class="geolocation__link" href="https://2gis.kz/geo/70000001044873839" target="_blank" rel="noopener">
+				Картаға өту
+			</a>
 		</div>
 	</section>
 
@@ -264,7 +278,7 @@
 		<div class="container footer__container">
 			<h2 class="footer__title title">Біз сіздерді күтеміз!</h2>
 			<p class="footer__heart zoom-hidden">❤️</p>
-			<p class="footer__text hidden">Нұрлыбек & Аймира 12.09.2026</p>
+			<p class="footer__text hidden">Данияр & Диляра 15.08.2026</p>
 		</div>
 	</footer>
 

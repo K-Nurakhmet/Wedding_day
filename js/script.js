@@ -18,17 +18,16 @@ audio.addEventListener('ended', () => {
 });
 
 //!------------------------------------------------- Calendar-Time -------------------------------------------------//
-const targetDate = new Date("September 12, 2026 00:00:00").getTime();
+const targetDate = new Date("2026-08-15T18:00:00").getTime();
 
 function updateCountdown() {
-    const now = new Date().getTime();
+    const now = Date.now();
     const distance = targetDate - now;
 
     if (distance <= 0) {
-        document.getElementById("cd-d").innerText = "00";
-        document.getElementById("cd-h").innerText = "00";
-        document.getElementById("cd-m").innerText = "00";
-        document.getElementById("cd-s").innerText = "00";
+        ["cd-d", "cd-h", "cd-m", "cd-s"].forEach(id => {
+            document.getElementById(id).textContent = "00";
+        });
         clearInterval(timer);
         return;
     }
@@ -38,10 +37,10 @@ function updateCountdown() {
     const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
     const seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
-    document.getElementById("cd-d").innerText = String(days).padStart(2, "0");
-    document.getElementById("cd-h").innerText = String(hours).padStart(2, "0");
-    document.getElementById("cd-m").innerText = String(minutes).padStart(2, "0");
-    document.getElementById("cd-s").innerText = String(seconds).padStart(2, "0");
+    document.getElementById("cd-d").textContent = String(days).padStart(2, "0");
+    document.getElementById("cd-h").textContent = String(hours).padStart(2, "0");
+    document.getElementById("cd-m").textContent = String(minutes).padStart(2, "0");
+    document.getElementById("cd-s").textContent = String(seconds).padStart(2, "0");
 }
 
 updateCountdown();

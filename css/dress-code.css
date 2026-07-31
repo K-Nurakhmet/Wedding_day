@@ -16,6 +16,13 @@
 	transform: scaleX(-1)
 }
 
+.dress-code__hand {
+	position: absolute;
+	top: -30px;
+	left: 0;
+	object-fit: cover;
+}
+
 .dress-code__container {
 	display: flex;
 	flex-direction: column;
@@ -25,33 +32,126 @@
 	text-align: center;
 }
 
-.dress-code__title {
-	font-size: clamp(38px, 8vw, 56px);
-	font-weight: 300;
-	text-transform: uppercase;
-	color: var(--gold2);
+.dress-code__content {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 30px;
+	width: 100%;
 }
 
 .dree-code__img {
-	width: 258px;
-	height: 118px;
-	object-fit: contain;
+	width: 220px;
+	height: auto;
 }
 
-.drees-code__text {
-	color: var(--text);
+.countdown-card {
+
+	width: min(95%, 420px);
+
+	padding: 30px 24px;
+
+	border: 1px solid rgba(212, 175, 55, .45);
+
+	border-radius: 24px;
+
+	background: rgba(20, 20, 20, .35);
+
+	backdrop-filter: blur(8px);
+
+	box-shadow:
+		0 0 30px rgba(212, 175, 55, .08),
+		inset 0 0 0 1px rgba(255, 255, 255, .04);
+
+}
+
+.countdown-title {
+	margin-bottom: 22px;
+
+	font-family: "Cormorant Garamond", serif;
+
+	font-size: 32px;
+
+	color: var(--gold2);
+
+	letter-spacing: 2px;
+
 }
 
 .drees-code__box {
+
 	display: flex;
-	justify-content: center;
-	gap: 18px;
+
+	justify-content: space-between;
+
+	gap: 12px;
+
 }
 
 .drees-code__box-time {
-	color: var(--white);
+
+	flex: 1;
+
+	display: flex;
+
+	flex-direction: column;
+
+	align-items: center;
+
+	padding: 18px 10px;
+
+	border-radius: 18px;
+
+	background: rgba(255, 255, 255, .04);
+
+	border: 1px solid rgba(212, 175, 55, .18);
+
 }
 
-.drees-code__box-time__text {
-	color: var(--text);
+.drees-code__box-time span {
+
+	font-size: 42px;
+
+	font-weight: 600;
+
+	font-family: "Cormorant Garamond", serif;
+
+	color: #F3D98A;
+
+	line-height: 1;
+
+}
+
+.drees-code__box-time small {
+
+	margin-top: 10px;
+
+	font-size: 11px;
+
+	letter-spacing: 2px;
+
+	color: #d6c8a2;
+
+}
+
+@media(max-width:480px) {
+
+	.drees-code__box {
+
+		gap: 8px;
+
+	}
+
+	.drees-code__box-time {
+
+		padding: 14px 6px;
+
+	}
+
+	.drees-code__box-time span {
+
+		font-size: 34px;
+
+	}
+
 }

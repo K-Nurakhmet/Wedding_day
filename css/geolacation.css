@@ -9,13 +9,6 @@
 	background-color: black;
 }
 
-.geolacation__hand {
-	position: absolute;
-	top: -30px;
-	left: 0;
-	object-fit: cover;
-}
-
 .geolocation__container {
 	display: flex;
 	flex-direction: column;
@@ -32,6 +25,8 @@
 }
 
 .geolocation__text {
+	font-family: Atziluth;
+	font-size: 60px;
 	margin-bottom: 10px;
 }
 
